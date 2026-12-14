@@ -2,7 +2,7 @@
 
 A phishing URL detector that reads **only the text of the link**. It never opens the website, works offline, and explains every decision in plain words.
 
-**Live demo:** _add your Streamlit app link here after deployment_
+**Live demo:** https://phishing-detector-uap.streamlit.app
 
 CSE 400 Final Year Design Project, Department of Computer Science & Engineering, University of Asia Pacific.
 
